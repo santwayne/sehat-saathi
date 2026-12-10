@@ -519,7 +519,7 @@ ALTER TABLE patients ADD COLUMN IF NOT EXISTS followup_opt_out_at TIMESTAMP WITH
 
 -- ===== 009_loopdesk_hub.sql =====
 -- 009: Loopdesk hub (Nov 2026). Sehat Saathi becomes one of Loopdesk's packages
--- for hospitals. The hub (app.loopdeskai.wayneesolutions.com) sells and bills
+-- for hospitals. The hub (portal.loopdeskai.com) sells and bills
 -- the plan, creates the hospital here (POST /api/hub/provision), signs staff in
 -- (/sso) and owns the hospital's WhatsApp number. Hospitals made by hand keep
 -- working exactly as before. Idempotent.
